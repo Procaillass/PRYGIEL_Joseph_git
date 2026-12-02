@@ -1,0 +1,7 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Captures locales et banque de tuiles non utilisée par le prototype
+/*.avi
+/Images/Tiles/
