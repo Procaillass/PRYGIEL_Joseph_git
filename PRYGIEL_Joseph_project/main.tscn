@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://daw4ru2b7hc7y"]
+
+[ext_resource type="Script" uid="uid://d08dk3iy088oj" path="res://rows.gd" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://du0ls1b05cu5c" path="res://player.tscn" id="1_ig7tw"]
+
+[node name="Main" type="Node2D" unique_id=1328050996]
+
+[node name="Rows" type="Node2D" parent="." unique_id=1100085465]
+script = ExtResource("1_0xm2m")
+
+[node name="Objectif" type="ColorRect" parent="Rows" unique_id=312222220]
+offset_right = 680.0
+offset_bottom = 57.5
+mouse_filter = 2
+color = Color(0.23, 0.52, 0.34, 1)
+
+[node name="Route5" type="ColorRect" parent="Rows" unique_id=1748992476]
+offset_top = 57.5
+offset_right = 680.0
+offset_bottom = 115.0
+mouse_filter = 2
+color = Color(0.35, 0.38, 0.43, 1)
+
+[node name="Route4" type="ColorRect" parent="Rows" unique_id=1045165154]
+offset_top = 115.0
+offset_right = 680.0
+offset_bottom = 172.5
+mouse_filter = 2
+color = Color(0.42, 0.44, 0.48, 1)
+
+[node name="Route3" type="ColorRect" parent="Rows" unique_id=2083811421]
+offset_top = 172.5
+offset_right = 680.0
+offset_bottom = 230.0
+mouse_filter = 2
+color = Color(0.35, 0.38, 0.43, 1)
+
+[node name="SafeZone" type="ColorRect" parent="Rows" unique_id=1220084878]
+offset_top = 230.0
+offset_right = 680.0
+offset_bottom = 287.5
+mouse_filter = 2
+color = Color(0.23, 0.52, 0.34, 1)
+
+[node name="Route2" type="ColorRect" parent="Rows" unique_id=140124975]
+offset_top = 287.5
+offset_right = 680.0
+offset_bottom = 345.0
+mouse_filter = 2
+color = Color(0.35, 0.38, 0.43, 1)
+
+[node name="Route1" type="ColorRect" parent="Rows" unique_id=940881441]
+offset_top = 345.0
+offset_right = 680.0
+offset_bottom = 402.5
+mouse_filter = 2
+color = Color(0.42, 0.44, 0.48, 1)
+
+[node name="StartZone" type="ColorRect" parent="Rows" unique_id=1446715535]
+offset_top = 402.5
+offset_right = 680.0
+offset_bottom = 460.0
+mouse_filter = 2
+color = Color(0.23, 0.52, 0.34, 1)
+
+[node name="Player" parent="." unique_id=1051127997 node_paths=PackedStringArray("rows", "sprite_2d_frog") instance=ExtResource("1_ig7tw")]
+rows = NodePath("../Rows")
+sprite_2d_frog = NodePath("Sprite2D_frog")
+
+[editable path="Player"]
