@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bcivsm1dk8b5f"]
+
+[ext_resource type="Script" uid="uid://clfvyvypgi0f" path="res://spawner.gd" id="1_yp5lu"]
+[ext_resource type="PackedScene" uid="uid://co0m37edvrr6r" path="res://vehicule.tscn" id="2_ttk4a"]
+
+[node name="Spawner" type="Node2D" unique_id=313869530]
+script = ExtResource("1_yp5lu")
+scene_vehicule = ExtResource("2_ttk4a")
+
+[node name="Timer" type="Timer" parent="." unique_id=1032822542]
