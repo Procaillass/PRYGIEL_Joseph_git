@@ -6,6 +6,7 @@ enum Sens { DROITE, GAUCHE }
 @export var vitesse: float = 120.0
 @export var intervalle: float = 2.0
 @export var sens: Sens = Sens.DROITE
+@export var texture_animal: Texture2D
 
 @onready var timer: Timer = $Timer
 @onready var route: ColorRect = get_parent() as ColorRect
@@ -22,6 +23,9 @@ func _ready() -> void:
 
 func creer_vehicule() -> void:
 	var vehicule = scene_vehicule.instantiate() as Vehicule
+
+	if texture_animal != null:
+		vehicule.texture = texture_animal
 
 	# Adapter la taille du véhicule à la route
 	var echelle = route.size.y * 0.8 / vehicule.texture.get_height()
