@@ -4,7 +4,7 @@
 
 Un jeu de traversée en 2D sous **Godot 4.7**, réalisé par **Joseph Prygiel** pour le cours d’Outils créatifs.
 
-[**Journal de suivi sur Notion**](https://app.notion.com/p/Projet-de-jeu-Cours-Outils-Cr-atifs-3f0c02a8915f80c78ecdc494d6de047c) · [Jouer](#jouer-au-prototype) · [Voir la vidéo](#démonstration-vidéo)
+[**Journal de suivi sur Notion**](https://app.notion.com/p/Projet-de-jeu-Cours-Outils-Cr-atifs-3f0c02a8915f80c78ecdc494d6de047c) 
 
 ## Le jeu
 
