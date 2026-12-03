@@ -1,49 +1,44 @@
-<p align="center">
-  <img src="PRYGIEL_Joseph_project/Images/Animals/frog.png" width="104" alt="Grenouille de FroggyTheFrog">
-</p>
+# FroggyTheFrog
 
-<h1 align="center">FroggyTheFrog</h1>
+![Sprite de la grenouille](https://raw.githubusercontent.com/Procaillass/PRYGIEL_Joseph_git/main/PRYGIEL_Joseph_project/Images/Animals/frog.png)
 
-<p align="center">Un jeu de traversée en 2D sous Godot 4.7, réalisé par Joseph Prygiel pour le cours d’Outils créatifs.</p>
+Un jeu de traversée en 2D sous **Godot 4.7**, réalisé par **Joseph Prygiel** pour le cours d’Outils créatifs.
 
-<p align="center">
-  <a href="https://app.notion.com/p/Projet-de-jeu-Cours-Outils-Cr-atifs-3f0c02a8915f80c78ecdc494d6de047c?source=copy_link"><strong>Journal de suivi sur Notion</strong></a>
-  · <a href="#lancer-le-jeu">Lancer le jeu</a>
-  · <a href="#critères-du-cours">Critères du cours</a>
-</p>
+[**Journal de suivi sur Notion**](https://app.notion.com/p/Projet-de-jeu-Cours-Outils-Cr-atifs-3f0c02a8915f80c78ecdc494d6de047c) · [Jouer](#jouer-au-prototype) · [Voir la vidéo](#démonstration-vidéo)
 
 ## Le jeu
 
-Guide la grenouille jusqu’à l’autre côté de la route. Cinq voies font circuler des obstacles dans les deux sens, avec une zone de repos au milieu. Une collision déclenche l’écran de fin de partie. La zone d’arrivée est en place et la validation de la victoire reste à implémenter.
+Pars du bas de l’écran et guide la grenouille jusqu’à la zone d’arrivée. Cinq voies font circuler des animaux dans les deux sens, avec une zone de repos au milieu.
 
-## Lancer le jeu
+- **En place** · Déplacements, obstacles à vitesse variable, collisions et redémarrage après un Game Over.
+- **À terminer** · Valider la victoire quand la grenouille atteint l’arrivée.
 
-1. Récupère le dépôt sur ton ordinateur.
-2. Dans Godot 4.7, importe [`PRYGIEL_Joseph_project/project.godot`](PRYGIEL_Joseph_project/project.godot).
+## Jouer au prototype
+
+1. Clone ou télécharge le dépôt.
+2. Dans **Godot 4.7**, importe [`PRYGIEL_Joseph_project/project.godot`](PRYGIEL_Joseph_project/project.godot).
 3. Lance le jeu avec **F5**.
 
-| Touche | Action |
+| Commandes | Action |
 | --- | --- |
-| **←** et **→** | Se déplacer le long d’une rangée |
-| **↑** et **↓** | Passer à la rangée voisine |
-| **R** | Recommencer après une collision |
+| ← / → | Se déplacer le long d’une rangée |
+| ↑ / ↓ | Passer à la rangée voisine |
+| R | Recommencer après une collision |
 
 ## Critères du cours
 
-**Remise le 27 décembre 2026.** Le tableau indique où retrouver chaque notion dans le projet pour préparer le rapport.
+**Remise le 27 décembre 2026** · Rapport attendu sous le nom `PRYGIEL_Joseph_rapport.pdf`.
 
-| Critère | Exemple dans le projet |
+| Critère | Où le retrouver |
 | --- | --- |
-| Modifier les coordonnées d’un objet en code | Déplacement de la grenouille avec `global_position` dans [`player.gd`](PRYGIEL_Joseph_project/player.gd) |
-| Paramètre réglable à l’extérieur du nœud | Vitesse, intervalle, sens et texture exposés dans [`spawner.gd`](PRYGIEL_Joseph_project/spawner.gd) |
-| Input paramétré | Action `restart` définie dans le projet et utilisée dans [`gameover.gd`](PRYGIEL_Joseph_project/gameover.gd) |
-| Condition `if` | Sens de circulation choisi à la création d’un véhicule dans [`spawner.gd`](PRYGIEL_Joseph_project/spawner.gd) |
-| Boucle `for` | Positionnement des rangées dans [`rows.gd`](PRYGIEL_Joseph_project/rows.gd) |
-| Classe avec une variable et une fonction membres | Classe `Vehicule`, variable `vitesse` et fonction `_process()` dans [`vehicule.gd`](PRYGIEL_Joseph_project/vehicule.gd) |
-| Énumération `enum` | `Sens` avec `DROITE` et `GAUCHE` dans [`spawner.gd`](PRYGIEL_Joseph_project/spawner.gd) |
-| Signal connecté et émis | `game_over` émis dans [`player.gd`](PRYGIEL_Joseph_project/player.gd) et connecté dans [`gameover.gd`](PRYGIEL_Joseph_project/gameover.gd) |
-
-Le rapport doit porter le nom `PRYGIEL_Joseph_rapport.pdf`.
+| Modification des coordonnées en code | Déplacement de la grenouille avec `global_position` dans [player.gd](PRYGIEL_Joseph_project/player.gd) |
+| Paramètre réglable à l’extérieur du nœud | Vitesse, intervalle, sens et texture exposés dans [spawner.gd](PRYGIEL_Joseph_project/spawner.gd) |
+| Input paramétré | Action `restart` dans [project.godot](PRYGIEL_Joseph_project/project.godot), utilisée dans [gameover.gd](PRYGIEL_Joseph_project/gameover.gd) |
+| Condition `if` | Choix du sens de circulation dans [spawner.gd](PRYGIEL_Joseph_project/spawner.gd) |
+| Boucle `for` | Positionnement des rangées dans [rows.gd](PRYGIEL_Joseph_project/rows.gd) |
+| Classe avec une variable et une fonction membres | Classe `Vehicule`, variable `vitesse` et fonction `_process()` dans [vehicule.gd](PRYGIEL_Joseph_project/vehicule.gd) |
+| Énumération `enum` | `Sens` avec `DROITE` et `GAUCHE` dans [spawner.gd](PRYGIEL_Joseph_project/spawner.gd) |
+| Signal connecté et émis | `game_over` émis dans [player.gd](PRYGIEL_Joseph_project/player.gd) et connecté dans [gameover.gd](PRYGIEL_Joseph_project/gameover.gd) |
 
 ## Crédits
 
@@ -51,4 +46,4 @@ Sprites des animaux par Kenney, [Animal Pack Remastered](https://kenney.nl/asset
 
 ## Démonstration vidéo
 
-[Voir la démo de FroggyTheFrog (MP4)](docs/demo-froggythefrog.mp4)
+[**Voir la démo de FroggyTheFrog** (MP4)](docs/demo-froggythefrog.mp4)
