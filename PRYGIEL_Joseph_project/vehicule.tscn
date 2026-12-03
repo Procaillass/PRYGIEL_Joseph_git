@@ -3,6 +3,15 @@
 [ext_resource type="Texture2D" uid="uid://btfwpwy7d7g3o" path="res://Images/Animals/snake.png" id="1_oqofu"]
 [ext_resource type="Script" uid="uid://ce88etbbpxexk" path="res://vehicule.gd" id="2_oqofu"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oqofu"]
+size = Vector2(128, 127)
+
 [node name="Vehicule" type="Sprite2D" unique_id=441226162]
 texture = ExtResource("1_oqofu")
 script = ExtResource("2_oqofu")
+
+[node name="HitBox" type="Area2D" parent="." unique_id=1366785617]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox" unique_id=1595916160]
+position = Vector2(0, -5.5)
+shape = SubResource("RectangleShape2D_oqofu")
