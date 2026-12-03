@@ -3,6 +3,13 @@
 [ext_resource type="Script" uid="uid://d08dk3iy088oj" path="res://rows.gd" id="1_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://du0ls1b05cu5c" path="res://player.tscn" id="1_ig7tw"]
 [ext_resource type="PackedScene" uid="uid://bcivsm1dk8b5f" path="res://spawner.tscn" id="2_h2yge"]
+[ext_resource type="Texture2D" uid="uid://c13n5mh6oqi0c" path="res://Images/Animals/dog.png" id="3_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://cx1aurjpp1y8b" path="res://Images/Animals/buffalo.png" id="4_272bh"]
+[ext_resource type="Texture2D" uid="uid://djg5oro28bsj4" path="res://Images/Animals/pig.png" id="5_5vw27"]
+[ext_resource type="Texture2D" uid="uid://dj7qxyuxroqaq" path="res://Images/Animals/zebra.png" id="6_kek77"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_s1fef"]
+size = Vector2(128, 128)
 
 [node name="Main" type="Node2D" unique_id=1328050996]
 
@@ -24,6 +31,7 @@ color = Color(0.35, 0.38, 0.43, 1)
 
 [node name="Spawner" parent="Rows/Route5" unique_id=313869530 instance=ExtResource("2_h2yge")]
 vitesse = 150.0
+texture_animal = ExtResource("3_1bvp3")
 
 [node name="Route4" type="ColorRect" parent="Rows" unique_id=1045165154]
 offset_top = 245.75
@@ -35,6 +43,7 @@ color = Color(0.42, 0.44, 0.48, 1)
 [node name="Spawner" parent="Rows/Route4" unique_id=1633904527 instance=ExtResource("2_h2yge")]
 vitesse = 220.0
 sens = 1
+texture_animal = ExtResource("4_272bh")
 
 [node name="Route3" type="ColorRect" parent="Rows" unique_id=2083811421]
 offset_top = 368.625
@@ -45,6 +54,7 @@ color = Color(0.35, 0.38, 0.43, 1)
 
 [node name="Spawner" parent="Rows/Route3" unique_id=2084116710 instance=ExtResource("2_h2yge")]
 vitesse = 100.0
+texture_animal = ExtResource("5_5vw27")
 
 [node name="SafeZone" type="ColorRect" parent="Rows" unique_id=1220084878]
 offset_top = 491.5
@@ -63,6 +73,7 @@ color = Color(0.35, 0.38, 0.43, 1)
 [node name="Spawner" parent="Rows/Route2" unique_id=2098038871 instance=ExtResource("2_h2yge")]
 vitesse = 180.0
 sens = 1
+texture_animal = ExtResource("6_kek77")
 
 [node name="Route1" type="ColorRect" parent="Rows" unique_id=940881441]
 offset_top = 737.25
@@ -83,5 +94,10 @@ color = Color(0.23, 0.52, 0.34, 1)
 [node name="Player" parent="." unique_id=1051127997 node_paths=PackedStringArray("rows", "sprite_2d_frog") instance=ExtResource("1_ig7tw")]
 rows = NodePath("../Rows")
 sprite_2d_frog = NodePath("Sprite2D_frog")
+
+[node name="HitBox" type="Area2D" parent="Player/Sprite2D_frog" parent_id_path=PackedInt32Array(1051127997, 209117213) index="0" unique_id=117827348]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player/Sprite2D_frog/HitBox" unique_id=1142199466]
+shape = SubResource("RectangleShape2D_s1fef")
 
 [editable path="Player"]
