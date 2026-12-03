@@ -11,6 +11,8 @@ texture = ExtResource("1_oqofu")
 script = ExtResource("2_oqofu")
 
 [node name="HitBox" type="Area2D" parent="." unique_id=1366785617]
+collision_layer = 2
+collision_mask = 0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox" unique_id=1595916160]
 position = Vector2(0, -5.5)
