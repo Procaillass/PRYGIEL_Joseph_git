@@ -44,7 +44,7 @@ Pars du bas de l’écran et guide la grenouille jusqu’à la zone d’arrivée
 
 Sprites des animaux par Kenney, [Animal Pack Remastered](https://kenney.nl/assets/animal-pack-remastered), sous licence [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 
-Présentation de la page Github [https://readme.so/](https://readme.so/)
+Présentation de la page Github [https://readme.so/](https://readme.so/).
 
 ## Démonstration vidéo
 
