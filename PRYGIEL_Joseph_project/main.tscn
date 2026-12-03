@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://cx1aurjpp1y8b" path="res://Images/Animals/buffalo.png" id="4_272bh"]
 [ext_resource type="Texture2D" uid="uid://djg5oro28bsj4" path="res://Images/Animals/pig.png" id="5_5vw27"]
 [ext_resource type="Texture2D" uid="uid://dj7qxyuxroqaq" path="res://Images/Animals/zebra.png" id="6_kek77"]
+[ext_resource type="Script" uid="uid://dxm2nogs8obm" path="res://gameover.gd" id="8_5vw27"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_s1fef"]
 size = Vector2(128, 128)
@@ -103,6 +104,7 @@ shape = SubResource("RectangleShape2D_s1fef")
 
 [node name="GameOver" type="CanvasLayer" parent="." unique_id=1683895947]
 process_mode = 3
+script = ExtResource("8_5vw27")
 
 [node name="Message" type="Label" parent="GameOver" unique_id=1079031083]
 propagate_maximum_size = true
