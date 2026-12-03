@@ -15,9 +15,12 @@ Pars du bas de l’écran et guide la grenouille jusqu’à la zone d’arrivée
 
 ## Jouer au prototype
 
-1. Clone ou télécharge le dépôt.
-2. Dans **Godot 4.7**, importe [`PRYGIEL_Joseph_project/project.godot`](PRYGIEL_Joseph_project/project.godot).
-3. Lance le jeu avec **F5**.
+1. [**Télécharge le projet complet (.zip)**](https://github.com/Procaillass/PRYGIEL_Joseph_git/archive/refs/heads/main.zip).
+2. Extrais le ZIP dans un **nouveau dossier dédié**, puis ouvre le sous-dossier `PRYGIEL_Joseph_project`.
+3. Dans le gestionnaire de projets de **Godot 4.7**, clique sur **Importer** et sélectionne le fichier `project.godot` de ce sous-dossier.
+4. Lance le jeu avec **F5**.
+
+Le fichier `project.godot` doit rester avec `main.tscn`, les scripts et le dossier `Images`. À la première ouverture, Godot génère automatiquement son cache `.godot` dans le dossier du projet.
 
 | Commandes | Action |
 | --- | --- |
