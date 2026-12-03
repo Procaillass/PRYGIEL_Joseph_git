@@ -1,4 +1,5 @@
 extends Node2D
+signal game_over
 
 @export var vitesse: float = 200.0
 @export var rows: Node2D
@@ -7,7 +8,7 @@ extends Node2D
 var ligne_actuelle: int = 0
 var demi_largeur: float = 0.0
 var largeur_ecran: float = 0.0
-
+var est_mort: bool = false
 
 func _ready() -> void:
 	if rows == null or sprite_2d_frog == null:
@@ -29,7 +30,17 @@ func _ready() -> void:
 
 	adapter_taille()
 	get_viewport().size_changed.connect(adapter_taille)
+	
+	var hitbox = sprite_2d_frog.get_node("Hitbox")
+	hitbox.area_entered.connect(_on_collision)
 
+func _on_collision(_area: Area2D) -> void:
+	if est_mort:
+		return
+
+	est_mort = true
+	game_over.emit()
+	print("GAME OVER")
 
 func adapter_taille() -> void:
 	# Récupérer la hauteur réelle d'une rangée

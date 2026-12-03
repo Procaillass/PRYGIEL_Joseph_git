@@ -17,14 +17,14 @@ size = Vector2(128, 128)
 script = ExtResource("1_0xm2m")
 
 [node name="Objectif" type="ColorRect" parent="Rows" unique_id=312222220]
-offset_right = 2866.0
+offset_right = 2396.0
 offset_bottom = 122.875
 mouse_filter = 2
 color = Color(0.23, 0.52, 0.34, 1)
 
 [node name="Route5" type="ColorRect" parent="Rows" unique_id=1748992476]
 offset_top = 122.875
-offset_right = 2866.0
+offset_right = 2396.0
 offset_bottom = 245.75
 mouse_filter = 2
 color = Color(0.35, 0.38, 0.43, 1)
@@ -35,7 +35,7 @@ texture_animal = ExtResource("3_1bvp3")
 
 [node name="Route4" type="ColorRect" parent="Rows" unique_id=1045165154]
 offset_top = 245.75
-offset_right = 2866.0
+offset_right = 2396.0
 offset_bottom = 368.625
 mouse_filter = 2
 color = Color(0.42, 0.44, 0.48, 1)
@@ -47,7 +47,7 @@ texture_animal = ExtResource("4_272bh")
 
 [node name="Route3" type="ColorRect" parent="Rows" unique_id=2083811421]
 offset_top = 368.625
-offset_right = 2866.0
+offset_right = 2396.0
 offset_bottom = 491.5
 mouse_filter = 2
 color = Color(0.35, 0.38, 0.43, 1)
@@ -58,14 +58,14 @@ texture_animal = ExtResource("5_5vw27")
 
 [node name="SafeZone" type="ColorRect" parent="Rows" unique_id=1220084878]
 offset_top = 491.5
-offset_right = 2866.0
+offset_right = 2396.0
 offset_bottom = 614.375
 mouse_filter = 2
 color = Color(0.23, 0.52, 0.34, 1)
 
 [node name="Route2" type="ColorRect" parent="Rows" unique_id=140124975]
 offset_top = 614.375
-offset_right = 2866.0
+offset_right = 2396.0
 offset_bottom = 737.25
 mouse_filter = 2
 color = Color(0.35, 0.38, 0.43, 1)
@@ -77,7 +77,7 @@ texture_animal = ExtResource("6_kek77")
 
 [node name="Route1" type="ColorRect" parent="Rows" unique_id=940881441]
 offset_top = 737.25
-offset_right = 2866.0
+offset_right = 2396.0
 offset_bottom = 860.125
 mouse_filter = 2
 color = Color(0.42, 0.44, 0.48, 1)
@@ -86,7 +86,7 @@ color = Color(0.42, 0.44, 0.48, 1)
 
 [node name="StartZone" type="ColorRect" parent="Rows" unique_id=1446715535]
 offset_top = 860.125
-offset_right = 2866.0
+offset_right = 2396.0
 offset_bottom = 983.0
 mouse_filter = 2
 color = Color(0.23, 0.52, 0.34, 1)
@@ -95,9 +95,28 @@ color = Color(0.23, 0.52, 0.34, 1)
 rows = NodePath("../Rows")
 sprite_2d_frog = NodePath("Sprite2D_frog")
 
-[node name="HitBox" type="Area2D" parent="Player/Sprite2D_frog" parent_id_path=PackedInt32Array(1051127997, 209117213) index="0" unique_id=117827348]
+[node name="Hitbox" type="Area2D" parent="Player/Sprite2D_frog" parent_id_path=PackedInt32Array(1051127997, 209117213) index="0" unique_id=117827348]
+collision_mask = 2
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Player/Sprite2D_frog/HitBox" unique_id=1142199466]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player/Sprite2D_frog/Hitbox" unique_id=1142199466]
 shape = SubResource("RectangleShape2D_s1fef")
+
+[node name="GameOver" type="CanvasLayer" parent="." unique_id=1683895947]
+process_mode = 3
+
+[node name="Message" type="Label" parent="GameOver" unique_id=1079031083]
+propagate_maximum_size = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_type_variation = &"GraphFrameTitleLabel"
+theme_override_colors/font_color = Color(0.93333334, 0.972549, 0.98039216, 0.83137256)
+theme_override_font_sizes/font_size = 40
+text = "GAME OVER 
+R pour recommencer"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [editable path="Player"]
