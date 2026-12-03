@@ -19,14 +19,14 @@ script = ExtResource("1_0xm2m")
 
 [node name="Objectif" type="ColorRect" parent="Rows" unique_id=312222220]
 offset_right = 2396.0
-offset_bottom = 122.875
+offset_bottom = 139.625
 mouse_filter = 2
 color = Color(0.23, 0.52, 0.34, 1)
 
 [node name="Route5" type="ColorRect" parent="Rows" unique_id=1748992476]
-offset_top = 122.875
+offset_top = 139.625
 offset_right = 2396.0
-offset_bottom = 245.75
+offset_bottom = 279.25
 mouse_filter = 2
 color = Color(0.35, 0.38, 0.43, 1)
 
@@ -35,9 +35,9 @@ vitesse = 150.0
 texture_animal = ExtResource("3_1bvp3")
 
 [node name="Route4" type="ColorRect" parent="Rows" unique_id=1045165154]
-offset_top = 245.75
+offset_top = 279.25
 offset_right = 2396.0
-offset_bottom = 368.625
+offset_bottom = 418.875
 mouse_filter = 2
 color = Color(0.42, 0.44, 0.48, 1)
 
@@ -47,9 +47,9 @@ sens = 1
 texture_animal = ExtResource("4_272bh")
 
 [node name="Route3" type="ColorRect" parent="Rows" unique_id=2083811421]
-offset_top = 368.625
+offset_top = 418.875
 offset_right = 2396.0
-offset_bottom = 491.5
+offset_bottom = 558.5
 mouse_filter = 2
 color = Color(0.35, 0.38, 0.43, 1)
 
@@ -58,16 +58,16 @@ vitesse = 100.0
 texture_animal = ExtResource("5_5vw27")
 
 [node name="SafeZone" type="ColorRect" parent="Rows" unique_id=1220084878]
-offset_top = 491.5
+offset_top = 558.5
 offset_right = 2396.0
-offset_bottom = 614.375
+offset_bottom = 698.125
 mouse_filter = 2
 color = Color(0.23, 0.52, 0.34, 1)
 
 [node name="Route2" type="ColorRect" parent="Rows" unique_id=140124975]
-offset_top = 614.375
+offset_top = 698.125
 offset_right = 2396.0
-offset_bottom = 737.25
+offset_bottom = 837.75
 mouse_filter = 2
 color = Color(0.35, 0.38, 0.43, 1)
 
@@ -77,18 +77,18 @@ sens = 1
 texture_animal = ExtResource("6_kek77")
 
 [node name="Route1" type="ColorRect" parent="Rows" unique_id=940881441]
-offset_top = 737.25
+offset_top = 837.75
 offset_right = 2396.0
-offset_bottom = 860.125
+offset_bottom = 977.375
 mouse_filter = 2
 color = Color(0.42, 0.44, 0.48, 1)
 
 [node name="Spawner" parent="Rows/Route1" unique_id=347455957 instance=ExtResource("2_h2yge")]
 
 [node name="StartZone" type="ColorRect" parent="Rows" unique_id=1446715535]
-offset_top = 860.125
+offset_top = 977.375
 offset_right = 2396.0
-offset_bottom = 983.0
+offset_bottom = 1117.0
 mouse_filter = 2
 color = Color(0.23, 0.52, 0.34, 1)
 
