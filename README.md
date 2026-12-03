@@ -48,3 +48,7 @@ Le rapport doit porter le nom `PRYGIEL_Joseph_rapport.pdf`.
 ## Crédits
 
 Sprites des animaux par Kenney, [Animal Pack Remastered](https://kenney.nl/assets/animal-pack-remastered), sous licence [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+
+## Démonstration vidéo
+
+[Voir la démo de FroggyTheFrog (MP4)](docs/demo-froggythefrog.mp4)
