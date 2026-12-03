@@ -11,7 +11,7 @@ Un jeu de traversée en 2D sous **Godot 4.7**, réalisé par **Joseph Prygiel** 
 Pars du bas de l’écran et guide la grenouille jusqu’à la zone d’arrivée. Cinq voies font circuler des animaux dans les deux sens, avec une zone de repos au milieu.
 
 - **En place** · Déplacements, obstacles à vitesse variable, collisions et redémarrage après un Game Over.
-- **À terminer** · Valider la victoire quand la grenouille atteint l’arrivée.
+- **À terminer** · La condition de victoire.
 
 ## Jouer au prototype
 
@@ -29,8 +29,6 @@ Le fichier `project.godot` doit rester avec `main.tscn`, les scripts et le dossi
 | R | Recommencer après une collision |
 
 ## Critères du cours
-
-**Remise le 27 décembre 2026** · Rapport attendu sous le nom `PRYGIEL_Joseph_rapport.pdf`.
 
 | Critère | Où le retrouver |
 | --- | --- |
