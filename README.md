@@ -22,15 +22,14 @@ Partir du bas de l’écran et guider la grenouille jusqu’à l'autre rive. Cin
 
 Le fichier `project.godot` doit rester avec `main.tscn`, les scripts et le dossier `Images`. À la première ouverture, Godot génère automatiquement son cache `.godot` dans le dossier du projet.
 
-| Commandes | Action |
-| --- | --- |
+| Contrôles |
+
 | ← / → | Se déplacer le long d’une rangée |
 | ↑ / ↓ | Passer à la rangée voisine |
-| R | Recommencer après une collision |
+| R | Recommencer après game over |
 
 ## Critères du cours
 
-| --- | --- |
 | Modification des coordonnées | Déplacement de la grenouille avec `global_position` dans [player.gd](PRYGIEL_Joseph_project/player.gd) |
 | Paramètre réglable à l’extérieur du nœud | Vitesse, intervalle, sens et texture exposés dans [spawner.gd](PRYGIEL_Joseph_project/spawner.gd) |
 | Input paramétré | Action `restart` dans [project.godot](PRYGIEL_Joseph_project/project.godot), utilisée dans [gameover.gd](PRYGIEL_Joseph_project/gameover.gd) |
