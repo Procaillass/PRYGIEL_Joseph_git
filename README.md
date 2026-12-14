@@ -2,23 +2,23 @@
 
 ![Sprite de la grenouille](https://raw.githubusercontent.com/Procaillass/PRYGIEL_Joseph_git/main/PRYGIEL_Joseph_project/Images/Animals/frog.png)
 
-Jeu de traversée 2D sous **Godot**, réalisé par **Joseph Prygiel** pour le cours d’Outils créatifs B1L1 JV HD 20206-2027.
+Jeu de traversée en 2D sous **Godot**, réalisé par **Joseph Prygiel** pour le cours d’Outils créatifs B1L1 JV HD 20206-2027.
 
 [**Journal de suivi sur Notion**](https://app.notion.com/p/Projet-de-jeu-Cours-Outils-Cr-atifs-3f0c02a8915f80c78ecdc494d6de047c) 
 
 ## Le jeu
 
-Pars du bas de l’écran et guide la grenouille jusqu’à la zone d’arrivée. Cinq voies font circuler des animaux dans les deux sens, avec une zone de repos au milieu.
+Partir du bas de l’écran et guider la grenouille jusqu’à l'autre rive. Cinq voies font circuler des animaux dans les deux sens avec une zone de repos au milieu.
 
 - **En place** · Déplacements, obstacles à vitesse variable, collisions et redémarrage après un Game Over.
 - **À terminer** · La condition de victoire.
 
-## Jouer au prototype
+## Tester le prototype
 
-1. [**Télécharge le projet complet (.zip)**](https://github.com/Procaillass/PRYGIEL_Joseph_git/archive/refs/heads/main.zip).
-2. Extrais le ZIP dans un **nouveau dossier dédié**, puis ouvre le sous-dossier `PRYGIEL_Joseph_project`.
-3. Dans le gestionnaire de projets de **Godot 4.7**, clique sur **Importer** et sélectionne le fichier `project.godot` de ce sous-dossier.
-4. Lance le jeu avec **F5**.
+1. [Télécharger**Télécharger le projet complet (.zip)**](https://github.com/Procaillass/PRYGIEL_Joseph_git/archive/refs/heads/main.zip).
+2. Extraire du ZIP dans un **nouveau dossier dédié** puis ouvrir le sous-dossier `PRYGIEL_Joseph_project`.
+3. Dans le gestionnaire de projets de **Godot**, cliquer sur **Importer** et sélectionner le fichier `project.godot` de ce sous-dossier.
+4. Lancer le jeu avec **F5**.
 
 Le fichier `project.godot` doit rester avec `main.tscn`, les scripts et le dossier `Images`. À la première ouverture, Godot génère automatiquement son cache `.godot` dans le dossier du projet.
 
