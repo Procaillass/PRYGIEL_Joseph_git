@@ -15,7 +15,7 @@ Partir du bas de l’écran et guider la grenouille jusqu’à l'autre rive. Cin
 
 ## Tester le prototype
 
-1. [Télécharger**Télécharger le projet complet (.zip)**](https://github.com/Procaillass/PRYGIEL_Joseph_git/archive/refs/heads/main.zip).
+1. [**Télécharger le projet complet (.zip)**](https://github.com/Procaillass/PRYGIEL_Joseph_git/archive/refs/heads/main.zip).
 2. Extraire du ZIP dans un **nouveau dossier dédié** puis ouvrir le sous-dossier `PRYGIEL_Joseph_project`.
 3. Dans le gestionnaire de projets de **Godot**, cliquer sur **Importer** et sélectionner le fichier `project.godot` de ce sous-dossier.
 4. Lancer le jeu avec **F5**.
@@ -30,9 +30,8 @@ Le fichier `project.godot` doit rester avec `main.tscn`, les scripts et le dossi
 
 ## Critères du cours
 
-| Critère | Où le retrouver |
 | --- | --- |
-| Modification des coordonnées en code | Déplacement de la grenouille avec `global_position` dans [player.gd](PRYGIEL_Joseph_project/player.gd) |
+| Modification des coordonnées | Déplacement de la grenouille avec `global_position` dans [player.gd](PRYGIEL_Joseph_project/player.gd) |
 | Paramètre réglable à l’extérieur du nœud | Vitesse, intervalle, sens et texture exposés dans [spawner.gd](PRYGIEL_Joseph_project/spawner.gd) |
 | Input paramétré | Action `restart` dans [project.godot](PRYGIEL_Joseph_project/project.godot), utilisée dans [gameover.gd](PRYGIEL_Joseph_project/gameover.gd) |
 | Condition `if` | Choix du sens de circulation dans [spawner.gd](PRYGIEL_Joseph_project/spawner.gd) |
