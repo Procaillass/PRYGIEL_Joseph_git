@@ -2,7 +2,7 @@
 
 ![Sprite de la grenouille](https://raw.githubusercontent.com/Procaillass/PRYGIEL_Joseph_git/main/PRYGIEL_Joseph_project/Images/Animals/frog.png)
 
-Jeu de traversée en 2D sous **Godot**, réalisé par **Joseph Prygiel** pour le cours d’Outils créatifs B1L1 JV HD 20206-2027.
+Jeu de traversée en 2D sous **Godot**, réalisé par **Joseph Prygiel** pour le cours d’Outils créatifs B1L1 JV HD 2026-2027.
 
 [**Journal de suivi sur Notion**](https://app.notion.com/p/Projet-de-jeu-Cours-Outils-Cr-atifs-3f0c02a8915f80c78ecdc494d6de047c) 
 
