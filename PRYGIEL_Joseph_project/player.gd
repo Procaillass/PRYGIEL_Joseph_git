@@ -21,11 +21,10 @@ func _ready() -> void:
 		set_process(false)
 		return
 
-	# Initialisation du sprite
 	sprite_2d_frog.centered = true
 	sprite_2d_frog.position = Vector2.ZERO
 
-	# Départ sur la dernière rangée
+	# départ en bas
 	ligne_actuelle = rows.get_child_count() - 1
 
 	adapter_taille()
@@ -43,7 +42,6 @@ func _on_collision(_area: Area2D) -> void:
 	print("GAME OVER")
 
 func adapter_taille() -> void:
-	# Récupérer la hauteur réelle d'une rangée
 	var rangee = rows.get_child(0) as ColorRect
 
 	if rangee == null:
@@ -51,13 +49,12 @@ func adapter_taille() -> void:
 
 	var hauteur_rangee = rangee.get_global_rect().size.y
 
-	# Adapter proportionnellement le sprite
+	# taille grenouille
 	var hauteur_texture = sprite_2d_frog.texture.get_height()
 	var echelle = hauteur_rangee / (hauteur_texture * abs(global_scale.y))
 
 	sprite_2d_frog.scale = Vector2.ONE * echelle
 
-	# Mettre à jour les limites horizontales
 	largeur_ecran = get_viewport_rect().size.x
 
 	demi_largeur = (
@@ -66,10 +63,9 @@ func adapter_taille() -> void:
 		/ 2.0
 	)
 
-	# Recentrer dans la rangée actuelle
 	centrer_sur_rangee()
 
-	# Garder le joueur dans les limites horizontales
+	# limites écran
 	global_position.x = clampf(
 		global_position.x,
 		demi_largeur,
@@ -87,7 +83,7 @@ func centrer_sur_rangee() -> void:
 
 
 func _process(delta: float) -> void:
-	# Déplacement horizontal fluide et limité
+	# gauche droite
 	var direction = Input.get_axis("ui_left", "ui_right")
 
 	global_position.x = clampf(
@@ -96,7 +92,7 @@ func _process(delta: float) -> void:
 		largeur_ecran - demi_largeur
 	)
 
-	# Déplacement vertical par rangée
+	# haut bas
 	if Input.is_action_just_pressed("ui_up"):
 		ligne_actuelle = maxi(ligne_actuelle - 1, 0)
 		centrer_sur_rangee()

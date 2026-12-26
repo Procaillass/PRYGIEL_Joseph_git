@@ -7,8 +7,10 @@ var limite_sortie: float
 
 
 func _process(delta: float) -> void:
+	# avance
 	position.x += vitesse * sens * delta
 
+	# sortie écran
 	if sens == 1 and position.x > limite_sortie:
 		queue_free()
 
