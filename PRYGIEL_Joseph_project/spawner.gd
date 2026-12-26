@@ -27,20 +27,17 @@ func creer_vehicule() -> void:
 	if texture_animal != null:
 		vehicule.texture = texture_animal
 
-	# Adapter la taille du véhicule à la route
+	# taille véhicule
 	var echelle = route.size.y * 0.8 / vehicule.texture.get_height()
 	vehicule.scale = Vector2.ONE * echelle
 
-	# Attribuer sa vitesse
 	vehicule.vitesse = vitesse
 
-	# Calculer la moitié de sa largeur
 	var demi_largeur = vehicule.texture.get_width() * echelle / 2.0
 
-	# Centrer verticalement le véhicule sur la route
 	vehicule.position.y = route.size.y / 2.0
 
-	# Définir son sens et son point de départ
+	# sens départ
 	if sens == Sens.DROITE:
 		vehicule.sens = 1
 		vehicule.position.x = -demi_largeur
@@ -51,5 +48,4 @@ func creer_vehicule() -> void:
 		vehicule.position.x = route.size.x + demi_largeur
 		vehicule.limite_sortie = -demi_largeur
 
-	# Ajouter le véhicule dans la scène
 	add_child(vehicule)
