@@ -10,6 +10,7 @@ func _ready() -> void:
 
 
 func afficher_game_over() -> void:
+	# pause jeu
 	message.show()
 	get_tree().paused = true
 

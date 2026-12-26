@@ -12,6 +12,7 @@ func organiser_rangees() -> void:
 	if nombre_rangees == 0:
 		return
 
+	# taille rangées
 	var taille_ecran = get_viewport_rect().size
 	var hauteur_rangee = taille_ecran.y / nombre_rangees
 
